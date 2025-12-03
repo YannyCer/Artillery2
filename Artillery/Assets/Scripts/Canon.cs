@@ -25,16 +25,23 @@ public class Canon : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.Space))
         {
-            GameObject temp = Instantiate(BolaPrefab, puntaCanon.transform.position, transform.rotation);
+            if (AdministradorJuego.DisparosPorJuego > 0)
+            {
+                GameObject temp = Instantiate(BolaPrefab, puntaCanon.transform.position, transform.rotation);
 
-            // Correcci�n: Rigidbody (no RigidBody)
-            Rigidbody tempRB = temp.GetComponent<Rigidbody>();
+                Rigidbody tempRB = temp.GetComponent<Rigidbody>();
 
-            // Tu misma l�gica, pero usando Vector3 correcto
-            Vector3 direccionDisparo = transform.rotation.eulerAngles;
-            direccionDisparo.y = 90 - direccionDisparo.z;
+                Vector3 direccionDisparo = transform.rotation.eulerAngles;
+                direccionDisparo.y = 90 - direccionDisparo.z;
 
-            tempRB.linearVelocity = direccionDisparo.normalized * AdministradorJuego.VelocidadBala;
+                tempRB.linearVelocity = direccionDisparo.normalized * AdministradorJuego.VelocidadBala;
+
+                AdministradorJuego.DisparosPorJuego--;
+            }
+            else
+            {
+                Debug.LogWarning("Game Over Sin Munciones");
+            }
         }
     }
 }
