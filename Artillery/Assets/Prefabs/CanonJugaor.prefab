@@ -277,7 +277,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3144619128153992742}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: 0.034682877, w: 0.9993984}
+  m_LocalRotation: {x: 0, y: 0, z: 0.034681477, w: 0.9993984}
   m_LocalPosition: {x: 0.029, y: -0.507, z: -0.293}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -296,6 +296,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3036448992386617156}
+  - component: {fileID: 6695369170162000422}
   m_Layer: 0
   m_Name: PivoteCanon
   m_TagString: Untagged
@@ -311,14 +312,28 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5382446799620026653}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.041697722, y: -0.016782228, z: 0.008591033, w: 0.9989524}
-  m_LocalPosition: {x: -0.319, y: 0.44972467, z: 0.293}
+  m_LocalRotation: {x: 0.0413849, y: -0.017539488, z: 0.026798017, w: 0.9986298}
+  m_LocalPosition: {x: -0.31448576, y: 0.44955876, z: 0.2931353}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2750670500419847569}
+  - {fileID: 5960633431427411557}
   m_Father: {fileID: 374518869314276644}
-  m_LocalEulerAnglesHint: {x: 4.795, y: -1.887, z: 0.906}
+  m_LocalEulerAnglesHint: {x: 4.795, y: -1.887, z: 2.995}
+--- !u!114 &6695369170162000422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5382446799620026653}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 484154f526d4ec344aa733ab308318a2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  BolaPrefab: {fileID: 8857890113439889364, guid: 4a193a6313d98174cb8464642cde5947, type: 3}
 --- !u!1 &6038420247348602425
 GameObject:
   m_ObjectHideFlags: 0
@@ -731,3 +746,34 @@ CapsuleCollider:
   m_Height: 2
   m_Direction: 1
   m_Center: {x: 0.000000059604645, y: 0, z: -0.00000008940697}
+--- !u!1 &8392572718059207116
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5960633431427411557}
+  m_Layer: 0
+  m_Name: PuntaCanon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5960633431427411557
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8392572718059207116}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.035976563, y: 0.0022688748, z: -0.0628994, w: 0.9973687}
+  m_LocalPosition: {x: 0.21, y: 2.41, z: -0.35}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3036448992386617156}
+  m_LocalEulerAnglesHint: {x: -4.099, y: 0.52, z: -7.236}

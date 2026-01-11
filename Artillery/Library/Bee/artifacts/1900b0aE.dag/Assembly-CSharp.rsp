@@ -424,6 +424,8 @@
 -analyzer:"C:/Users/manu9/OneDrive/Escritorio/Arduino/6000.0.54f1/Editor/Data/Tools/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll"
 -analyzer:"C:/Users/manu9/OneDrive/Escritorio/Arduino/6000.0.54f1/Editor/Data/Tools/Unity.SourceGenerators/Unity.SourceGenerators.dll"
 -analyzer:"C:/Users/manu9/OneDrive/Escritorio/Arduino/6000.0.54f1/Editor/Data/Tools/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll"
+"Assets/Scripts/AdministradorJuego.cs"
+"Assets/Scripts/Canon.cs"
 "Assets/TutorialInfo/Scripts/Readme.cs"
 -langversion:9.0
 /deterministic
